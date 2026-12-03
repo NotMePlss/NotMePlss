@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/banner.svg" width="100%" alt="NotMePlss — Game cheats, AI and automation" />
+  <img src="./assets/banner.png" width="100%" alt="NotMePlss — Game cheats, AI and automation" />
 </p>
 
 <p align="center">
